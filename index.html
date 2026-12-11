@@ -225,11 +225,6 @@ img{display:block;max-width:100%}
     <img class="div" src="divider.webp" alt="">
     <p style="font-size:20px;margin:0">بحضوركم تكتمل أفراحنا، وبدعواتكم تحل البركة</p>
     <div class="wr"><img src="wreath_s.webp" alt=""><div class="names"><span class="ruq" style="font-size:clamp(40px,11vw,60px)">مصعب</span><img src="rings.webp" alt="و" style="width:40px"><span class="ruq" style="font-size:clamp(40px,11vw,60px)">أم أيمن</span></div></div>
-    <div class="acts" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
-      <a class="btn fill" id="wa" href="#" target="_blank" rel="noopener">شارك الدعوة على واتساب</a>
-      <button class="btn" id="cp" type="button">انسخ نص الدعوة</button>
-    </div>
-    <p class="muted" id="cpm" style="font-size:15px;min-height:1.5em"></p>
   </div>
 </section>
 
@@ -298,9 +293,6 @@ const tick=()=>{let ms=T-Date.now();
   const s=Math.floor(ms/1000);el('d').textContent=Math.floor(s/86400);el('h').textContent=p(Math.floor(s%86400/3600));el('m').textContent=p(Math.floor(s%3600/60));el('s').textContent=p(s%60)};
 tick();const timer=setInterval(tick,1000);
 
-const msg='بسم الله الرحمن الرحيم\nتتشرف الأسر الكريمة: آل أحمد محمد صالح، آل آدم محمد بله، آل آدم الدكيم، وآل يعقوب منوفلي\nبدعوتكم لمشاركتهم أفراح عقد قران وزفاف أبنائهم\nمصعب صلاح الدين أحمد محمد صالح\nو\nأم أيمن أحمد يعقوب منوفلي\n\nعقد القران: الجمعة 25 ديسمبر 2026، بعد الإفطار، الحاج يوسف المايقوما م9، منزل أحمد يعقوب منوفلي\nحفل الزفاف: السبت 26 ديسمبر 2026، الساعة 2:30 ظهراً، صالة فيتونيا، الخرطوم بحري\nموقع الصالة: https://maps.app.goo.gl/B7taSFp5pG1zDHQQ8\n\nبحضوركم تكتمل أفراحنا، وبدعواتكم تحل البركة';
-el('wa').href='https://wa.me/?text='+encodeURIComponent(msg);
-el('cp').addEventListener('click',()=>{navigator.clipboard.writeText(msg).then(()=>el('cpm').textContent='تم نسخ نص الدعوة').catch(()=>el('cpm').textContent='لم يتم النسخ، جرّب زر واتساب')});
 
 const cv=el('petals'),cx=cv.getContext('2d'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cols=['#f2aab4','#f8c4c4','#fcdcd2','#ec96a2','#fff6f0'];let W=0,H=0,ps=[];
