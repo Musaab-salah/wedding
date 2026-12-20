@@ -168,10 +168,10 @@ img{display:block;max-width:100%}
       <img src="crescent.webp" alt="" style="width:52px">
       <h3 class="ruq">حفل الزفاف</h3>
       <div class="date"><span>السبت</span><span class="n">26</span><span>ديسمبر 2026</span></div>
-      <ul><li><b>الساعة:</b> 1:30 ظهراً</li><li><b>المكان:</b> صالة فيتونيا</li><li>الخرطوم بحري</li></ul>
+      <ul><li><b>الساعة:</b> 1:00 ظهراً</li><li><b>المكان:</b> صالة فيتونيا</li><li>الخرطوم بحري</li></ul>
       <div class="acts">
         <a class="btn fill" href="https://maps.app.goo.gl/B7taSFp5pG1zDHQQ8" target="_blank" rel="noopener">📍 موقع الصالة على الخريطة</a>
-        <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%D8%B2%D9%81%D8%A7%D9%81%20%D9%85%D8%B5%D8%B9%D8%A8%20%D9%88%D8%A3%D9%85%20%D8%A3%D9%8A%D9%85%D9%86&amp;dates=20261226T113000Z/20261226T160000Z&amp;location=%D8%B5%D8%A7%D9%84%D8%A9%20%D9%81%D9%8A%D8%AA%D9%88%D9%86%D9%8A%D8%A7%D8%8C%20%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85%20%D8%A8%D8%AD%D8%B1%D9%8A" target="_blank" rel="noopener">أضف للتقويم</a>
+        <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%D8%B2%D9%81%D8%A7%D9%81%20%D9%85%D8%B5%D8%B9%D8%A8%20%D9%88%D8%A3%D9%85%20%D8%A3%D9%8A%D9%85%D9%86&amp;dates=20261226T110000Z/20261226T160000Z&amp;location=%D8%B5%D8%A7%D9%84%D8%A9%20%D9%81%D9%8A%D8%AA%D9%88%D9%86%D9%8A%D8%A7%D8%8C%20%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85%20%D8%A8%D8%AD%D8%B1%D9%8A" target="_blank" rel="noopener">أضف للتقويم</a>
       </div>
     </div>
   </div>
@@ -187,7 +187,7 @@ img{display:block;max-width:100%}
   <div class="card">
     <h2 class="ruq">باقي على الفرح</h2>
     <div class="cd" id="cd"><div><b id="d">–</b><span>يوم</span></div><div><b id="h">–</b><span>ساعة</span></div><div><b id="m">–</b><span>دقيقة</span></div><div><b id="s">–</b><span>ثانية</span></div></div>
-    <p class="muted" id="cdn" style="font-size:16px">حتى حفل الزفاف، السبت 26 ديسمبر الساعة 1:30 ظهراً بتوقيت الخرطوم</p>
+    <p class="muted" id="cdn" style="font-size:16px">حتى حفل الزفاف، السبت 26 ديسمبر الساعة 1:00 ظهراً بتوقيت الخرطوم</p>
   </div>
 </section>
 
@@ -209,7 +209,7 @@ img{display:block;max-width:100%}
       <circle cx="130" cy="48" r="10" fill="#fff8f4"/>
     </svg>
     <p style="font-size:21px;margin:0"><b style="color:var(--rg2)">صالة فيتونيا</b> — الخرطوم بحري</p>
-    <p class="muted" style="font-size:16px;margin:.2em 0 14px">السبت 26 ديسمبر 2026، الساعة 1:30 ظهراً</p>
+    <p class="muted" style="font-size:16px;margin:.2em 0 14px">السبت 26 ديسمبر 2026، الساعة 1:00 ظهراً</p>
     <a class="btn fill big" href="https://maps.app.goo.gl/B7taSFp5pG1zDHQQ8" target="_blank" rel="noopener">📍 افتح موقع الصالة</a>
   </div>
 </section>
@@ -286,7 +286,7 @@ async function tour(start){touring=true;tb.style.display='none';document.documen
   touring=false;document.documentElement.style.scrollBehavior=''}
 tb.addEventListener('click',()=>tour(true));
 
-const T=new Date('2026-12-26T13:30:00+02:00').getTime();
+const T=new Date('2026-12-26T13:00:00+02:00').getTime();
 const el=id=>document.getElementById(id),p=n=>String(n).padStart(2,'0');
 const tick=()=>{let ms=T-Date.now();
   if(ms<=0){el('cd').style.display='none';el('cdn').textContent='اليوم يوم الفرح، ألف مبروك';el('cdn').style.fontSize='22px';return}
